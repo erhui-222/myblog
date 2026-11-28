@@ -1,0 +1,17 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 环境配置（含密钥）
+.env
+
+# 数据库文件与备份
+backend/data/
+
+# 日志
+*.log
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
